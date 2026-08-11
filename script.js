@@ -134,7 +134,7 @@ const CONTENT = {
   ],
 
   contact: {
-    headline: "Let's Build Something Together",
+    headline: "Let's Build Together",
     sub: "Open for collaboration, internship opportunities, and tech projects.",
     items: [
       { type: "email", label: "Email", value: "ihsananshary6@gmail.com", href: "mailto:ihsananshary6@gmail.com", icon: "email" },
