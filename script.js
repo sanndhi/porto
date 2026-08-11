@@ -18,7 +18,7 @@ const CONTENT = {
       "Now, I am transitioning into AI, Data Science, and software development, actively building projects and improving my skills step by step."
     ],
     highlights: [
-      { icon: "🎓", label: "Telkom University", sub: "Informatics — Class of 2024", img: "assets/icons/telkom-university.svg" },
+      { icon: "🎓", label: "Telkom University", sub: "Informatics — Class of 2026", img: "assets/icons/telkom-university.svg" },
       { icon: "🤖", label: "AI & Data Science", sub: "Machine Learning · Big Data", img: null },
       { icon: "🏆", label: "Olympiad Alumni", sub: "Geography · Science · Informatics", img: null },
       { icon: "🚀", label: "Growth-Oriented", sub: "Building real-world projects", img: null }
