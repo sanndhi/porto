@@ -5,7 +5,7 @@ const CONTENT = {
   name: "Ihsan Anshary",
   fullName: "Ihsan Anshary Dhiya'ulhaq",
   title: "Informatics Student | AI & Data Science Enthusiast",
-  tagline: "I build data-driven and intelligent systems using machine learning and modern technology.",
+  tagline: "Exploring data and intelligent systems using machine learning and modern technology.",
   subTagline: "Currently focused on becoming an AI Engineer by building real-world projects.",
   university: "Telkom University",
   focus: "AI Engineering & Data Science",
@@ -13,7 +13,7 @@ const CONTENT = {
 
   about: {
     paragraphs: [
-      "I am a first-year Informatics student with a strong foundation in analytical thinking and problem solving.",
+      "I am a first year Informatics student with a strong foundation in analytical thinking and problem solving.",
       "My background in Geography Olympiads trained me to analyze data, recognize patterns, and solve complex problems.",
       "Now, I am transitioning into AI, Data Science, and software development, actively building projects and improving my skills step by step."
     ],
